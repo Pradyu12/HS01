@@ -1,0 +1,1 @@
+# HS01\n\nSports e-commerce frontend website — an earlier iteration of HanumanSports. Built with static HTML pages featuring product categories, checkout, login/register, and order tracking.\n\n## Pages\n- Cricket, Badminton, Ball Badminton, Accessories, Balls\n- Checkout, Order Tracking, Sale\n- Login, Register, Forgot Password
